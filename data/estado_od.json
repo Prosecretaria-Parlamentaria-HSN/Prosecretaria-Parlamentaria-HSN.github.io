@@ -682,7 +682,7 @@
   "137": {
     "estado": "PENDIENTE",
     "fecha": "18-06-2026",
-    "expedientes_probados": 2
+    "expedientes_probados": 1
   },
   "138": {
     "estado": "APROBADA",
@@ -2902,6 +2902,11 @@
   "581": {
     "estado": "PENDIENTE",
     "fecha": "10-12-2026",
+    "expedientes_probados": 1
+  },
+  "582": {
+    "estado": "PENDIENTE",
+    "fecha": "16-12-2026",
     "expedientes_probados": 1
   }
 }
