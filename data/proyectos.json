@@ -10412,7 +10412,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "GALARETTO, EDUARDO HORACIO"
     ],
@@ -10450,7 +10450,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "GALARETTO, EDUARDO HORACIO"
     ],
@@ -10488,7 +10488,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "GALARETTO, EDUARDO HORACIO"
     ],
@@ -10526,7 +10526,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "GALARETTO, EDUARDO HORACIO"
     ],
@@ -10564,7 +10564,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "GALARETTO, EDUARDO HORACIO"
     ],
@@ -10603,7 +10603,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "GALARETTO, EDUARDO HORACIO",
       "LOSADA, CAROLINA"
@@ -10643,7 +10643,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "SCHNEIDER, SILVANA LORENA"
     ],
@@ -10681,7 +10681,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "SCHNEIDER, SILVANA LORENA"
     ],
@@ -10719,7 +10719,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "SCHNEIDER, SILVANA LORENA"
     ],
@@ -10757,7 +10757,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "SCHNEIDER, SILVANA LORENA"
     ],
@@ -10795,7 +10795,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "SCHNEIDER, SILVANA LORENA"
     ],
@@ -10833,7 +10833,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "SCHNEIDER, SILVANA LORENA"
     ],
@@ -10877,7 +10877,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "RECALDE, MARIANO"
     ],
@@ -10915,7 +10915,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "GOERLING LARA, ENRIQUE MARTÍN"
     ],
@@ -10949,11 +10949,11 @@
     "sancionado": false,
     "ley_numero": null,
     "fecha_ley": null,
-    "archivado": false,
-    "fecha_archivo": null,
+    "archivado": true,
+    "fecha_archivo": "18/12/2026",
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "ROYON, FLAVIA GABRIELA"
     ],
@@ -10991,7 +10991,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "OROZCO, MARÍA EMILIA"
     ],
@@ -11029,7 +11029,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "SALINO, FERNANDO ALDO"
     ],
@@ -11067,7 +11067,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "SCHNEIDER, SILVANA LORENA"
     ],
@@ -11105,7 +11105,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "SCHNEIDER, SILVANA LORENA"
     ],
@@ -11143,7 +11143,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "SCHNEIDER, SILVANA LORENA"
     ],
@@ -11181,7 +11181,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "SCHNEIDER, SILVANA LORENA"
     ],
@@ -11223,7 +11223,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "ROYON, FLAVIA GABRIELA"
     ],
@@ -11266,7 +11266,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "ROYON, FLAVIA GABRIELA"
     ],
@@ -11304,7 +11304,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "BAHL, ADÁN HUMBERTO"
     ],
@@ -11343,7 +11343,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "BAHL, ADÁN HUMBERTO"
     ],
@@ -11381,7 +11381,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "BAHL, ADÁN HUMBERTO"
     ],
@@ -11420,7 +11420,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "CAPITANICH, JORGE MILTON"
     ],
@@ -11458,7 +11458,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "CAPITANICH, JORGE MILTON"
     ],
@@ -11496,7 +11496,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "CAPITANICH, JORGE MILTON"
     ],
@@ -11534,7 +11534,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "CAPITANICH, JORGE MILTON"
     ],
@@ -11572,7 +11572,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "CAPITANICH, JORGE MILTON"
     ],
@@ -11612,7 +11612,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "HUALA, MARÍA VICTORIA"
     ],
@@ -11650,7 +11650,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "HUALA, MARÍA VICTORIA"
     ],
@@ -11684,11 +11684,11 @@
     "sancionado": false,
     "ley_numero": null,
     "fecha_ley": null,
-    "archivado": false,
-    "fecha_archivo": null,
+    "archivado": true,
+    "fecha_archivo": "18/12/2026",
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "HUALA, MARÍA VICTORIA"
     ],
@@ -11729,7 +11729,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "SORIA, MARTIN IGNACIO",
       "GIMÉNEZ NAVARRO, MARÍA CELESTE"
@@ -11770,7 +11770,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "GUZMÁN CORAITA, GONZALO"
     ],
@@ -11808,7 +11808,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "SCHNEIDER, SILVANA LORENA"
     ],
@@ -11846,7 +11846,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "SCHNEIDER, SILVANA LORENA"
     ],
@@ -11884,7 +11884,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "BULLRICH, PATRICIA"
     ],
@@ -11922,7 +11922,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "FULLONE, ENZO PAOLO"
     ],
@@ -11960,7 +11960,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "LÓPEZ, MARÍA FLORENCIA"
     ],
@@ -12001,7 +12001,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "MARKS, ANA INÉS",
       "GIMÉNEZ NAVARRO, MARÍA CELESTE"
@@ -12041,7 +12041,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "VALENZUELA, MERCEDES GABRIELA"
     ],
@@ -12079,7 +12079,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "ROYON, FLAVIA GABRIELA"
     ],
@@ -12117,7 +12117,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "ROYON, FLAVIA GABRIELA"
     ],
@@ -12156,7 +12156,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "ROYON, FLAVIA GABRIELA"
     ],
@@ -12196,7 +12196,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "ROYON, FLAVIA GABRIELA"
     ],
@@ -12243,7 +12243,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28"
+    "_ultima_revision": "2026-12-20"
   },
   {
     "nro": 1792,
@@ -12275,7 +12275,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "CAPITANICH, JORGE MILTON"
     ],
@@ -12313,7 +12313,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "CAPITANICH, JORGE MILTON"
     ],
@@ -14353,7 +14353,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "GODOY, JUAN CRUZ",
       "SCHNEIDER, SILVANA LORENA"
@@ -14394,11 +14394,11 @@
     "sancionado": false,
     "ley_numero": null,
     "fecha_ley": null,
-    "archivado": false,
-    "fecha_archivo": null,
+    "archivado": true,
+    "fecha_archivo": "18/12/2026",
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "GODOY, JUAN CRUZ"
     ],
@@ -14436,7 +14436,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "SCHNEIDER, SILVANA LORENA"
     ],
@@ -14474,7 +14474,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "SCHNEIDER, SILVANA LORENA"
     ],
@@ -14513,7 +14513,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "ARCE, CARLOS OMAR",
       "ROJAS DECUT, SONIA ELIZABETH"
@@ -14554,7 +14554,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "ARCE, CARLOS OMAR",
       "ROJAS DECUT, SONIA ELIZABETH"
@@ -14595,7 +14595,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "ARCE, CARLOS OMAR",
       "ROJAS DECUT, SONIA ELIZABETH"
@@ -14631,11 +14631,11 @@
     "sancionado": false,
     "ley_numero": null,
     "fecha_ley": null,
-    "archivado": false,
-    "fecha_archivo": null,
+    "archivado": true,
+    "fecha_archivo": "18/12/2026",
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "ROJAS DECUT, SONIA ELIZABETH"
     ],
@@ -14669,11 +14669,11 @@
     "sancionado": false,
     "ley_numero": null,
     "fecha_ley": null,
-    "archivado": false,
-    "fecha_archivo": null,
+    "archivado": true,
+    "fecha_archivo": "18/12/2026",
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "ROJAS DECUT, SONIA ELIZABETH"
     ],
@@ -14707,11 +14707,11 @@
     "sancionado": false,
     "ley_numero": null,
     "fecha_ley": null,
-    "archivado": false,
-    "fecha_archivo": null,
+    "archivado": true,
+    "fecha_archivo": "16/12/2026",
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "ROJAS DECUT, SONIA ELIZABETH"
     ],
@@ -18552,7 +18552,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "MONTEVERDE, AGUSTÍN ANÍBAL"
     ],
@@ -18590,7 +18590,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "ABAD, MAXIMILIANO"
     ],
@@ -18628,7 +18628,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "BENSUSÁN, DANIEL PABLO"
     ],
@@ -18666,7 +18666,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "LÓPEZ, CÁNDIDA CRISTINA"
     ],
@@ -18704,7 +18704,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "LÓPEZ, MARÍA FLORENCIA"
     ],
@@ -18742,7 +18742,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "SORIA, MARTIN IGNACIO"
     ],
@@ -18780,7 +18780,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "DE PEDRO, EDUARDO ENRIQUE"
     ],
@@ -18818,7 +18818,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "KIRCHNER, ALICIA MARGARITA ANTONIA"
     ],
@@ -50364,7 +50364,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "MARKS, ANA INÉS"
     ],
@@ -50404,7 +50404,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "MARKS, ANA INÉS"
     ],
@@ -50442,7 +50442,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "KIRCHNER, ALICIA MARGARITA ANTONIA"
     ],
@@ -50480,7 +50480,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-28",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "CAPITANICH, JORGE MILTON"
     ],
@@ -192771,7 +192771,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-27"
+    "_ultima_revision": "2026-12-20"
   },
   {
     "nro": 22,
@@ -192798,7 +192798,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-27"
+    "_ultima_revision": "2026-12-20"
   },
   {
     "nro": 22,
@@ -192841,7 +192841,7 @@
     "firmantes_trazabilidad": [
       "RODAS, ANTONIO JOSÉ"
     ],
-    "_ultima_revision": "2026-11-27"
+    "_ultima_revision": "2026-12-20"
   },
   {
     "nro": 21,
@@ -192867,7 +192867,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-27"
+    "_ultima_revision": "2026-12-20"
   },
   {
     "nro": 21,
@@ -192893,7 +192893,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-27"
+    "_ultima_revision": "2026-12-20"
   },
   {
     "nro": 21,
@@ -192961,7 +192961,7 @@
     "firmantes_trazabilidad": [
       "RODAS, ANTONIO JOSÉ"
     ],
-    "_ultima_revision": "2026-11-27"
+    "_ultima_revision": "2026-12-20"
   },
   {
     "nro": 20,
@@ -192987,7 +192987,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-27"
+    "_ultima_revision": "2026-12-20"
   },
   {
     "nro": 20,
@@ -193039,7 +193039,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-27"
+    "_ultima_revision": "2026-12-20"
   },
   {
     "nro": 20,
@@ -193072,7 +193072,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-27",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "RODAS, ANTONIO JOSÉ"
     ],
@@ -193160,7 +193160,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-27"
+    "_ultima_revision": "2026-12-20"
   },
   {
     "nro": 19,
@@ -193195,7 +193195,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-27",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "RODAS, ANTONIO JOSÉ"
     ],
@@ -193256,7 +193256,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-27"
+    "_ultima_revision": "2026-12-20"
   },
   {
     "nro": 18,
@@ -193290,7 +193290,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-27",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "RODAS, ANTONIO JOSÉ"
     ],
@@ -193325,7 +193325,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-27"
+    "_ultima_revision": "2026-12-20"
   },
   {
     "nro": 17,
@@ -193359,7 +193359,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-27",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "RODAS, ANTONIO JOSÉ"
     ],
@@ -193419,7 +193419,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-27"
+    "_ultima_revision": "2026-12-20"
   },
   {
     "nro": 16,
@@ -193446,7 +193446,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-27"
+    "_ultima_revision": "2026-12-20"
   },
   {
     "nro": 16,
@@ -193472,7 +193472,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-27"
+    "_ultima_revision": "2026-12-20"
   },
   {
     "nro": 16,
@@ -193505,7 +193505,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-27",
+    "_ultima_revision": "2026-12-20",
     "autores_caratula": [
       "RODAS, ANTONIO JOSÉ"
     ],
@@ -193565,7 +193565,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-27"
+    "_ultima_revision": "2026-12-20"
   },
   {
     "nro": 15,
@@ -193591,7 +193591,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-27"
+    "_ultima_revision": "2026-12-20"
   },
   {
     "nro": 15,
@@ -193685,7 +193685,7 @@
     "firmantes_trazabilidad": [
       "RODAS, ANTONIO JOSÉ"
     ],
-    "_ultima_revision": "2026-11-27"
+    "_ultima_revision": "2026-12-20"
   },
   {
     "nro": 14,
@@ -194463,7 +194463,7 @@
     "firmantes_trazabilidad": [
       "SAPAG, SILVIA ESTELA"
     ],
-    "_ultima_revision": "2026-11-27"
+    "_ultima_revision": "2026-12-20"
   },
   {
     "nro": 7,
@@ -194582,7 +194582,7 @@
     "firmantes_trazabilidad": [
       "SAPAG, SILVIA ESTELA"
     ],
-    "_ultima_revision": "2026-11-27"
+    "_ultima_revision": "2026-12-20"
   },
   {
     "nro": 6,
@@ -194702,7 +194702,7 @@
     "firmantes_trazabilidad": [
       "SAPAG, SILVIA ESTELA"
     ],
-    "_ultima_revision": "2026-11-27"
+    "_ultima_revision": "2026-12-20"
   },
   {
     "nro": 5,
@@ -194822,7 +194822,7 @@
     "firmantes_trazabilidad": [
       "SAPAG, SILVIA ESTELA"
     ],
-    "_ultima_revision": "2026-11-27"
+    "_ultima_revision": "2026-12-20"
   },
   {
     "nro": 4,
@@ -194916,7 +194916,7 @@
     "firmantes_trazabilidad": [
       "SAPAG, SILVIA ESTELA"
     ],
-    "_ultima_revision": "2026-11-27"
+    "_ultima_revision": "2026-12-20"
   },
   {
     "nro": 3,
@@ -195010,7 +195010,7 @@
     "firmantes_trazabilidad": [
       "SAPAG, SILVIA ESTELA"
     ],
-    "_ultima_revision": "2026-11-27"
+    "_ultima_revision": "2026-12-20"
   },
   {
     "nro": 2,
